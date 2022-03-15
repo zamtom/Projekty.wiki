@@ -1,0 +1,1 @@
+[link do wybranego miejsca w repozytorium](https://github.com/zamtom/Projekty/tree/main/MrBuggy3/03%20plan%20test%C3%B3w)
